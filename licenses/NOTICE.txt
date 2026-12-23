@@ -1,0 +1,15 @@
+﻿DFTactileSensorTool v1.1.0 for Windows x64
+
+This package dynamically links Qt 6.8.3, including Qt Quick, Qt WebView,
+Qt WebEngine and Qt Serial Port.
+Copyright (C) The Qt Company Ltd. and other contributors.
+The GNU Lesser General Public License version 3 and GNU General Public
+License version 3 are included in this folder.
+Qt 6.8.3 source archive
+https://download.qt.io/archive/qt/6.8/6.8.3/submodules/
+
+Qt WebEngine includes Chromium and third-party components.
+https://doc.qt.io/qt-6.8/qtwebengine-licensing.html
+
+This package includes Microsoft Visual C++ x64 runtime libraries.
+Copyright (C) Microsoft Corporation.
